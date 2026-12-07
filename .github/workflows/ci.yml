@@ -44,5 +44,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/backspace-web:sha-${{ github.sha }}
-            ghcr.io/${{ github.repository_owner }}/backspace-web:latest
+            ghcr.io/mso-backspace/backspace-web:sha-${{ github.sha }}
+            ghcr.io/mso-backspace/backspace-web:latest
